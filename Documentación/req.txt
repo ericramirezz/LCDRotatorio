@@ -1,0 +1,16 @@
+DESPLIEGUE EN EL RENGLÓN DOS DEL LCD DE UN TEXTO 
+ROTATORIO CAPTURADO DESDE EL EMULADOR DE TERMINAL 
+Al ejecutarse el programa que se diseñe para fines de este 
+proyecto, se deben llevar a cabo las siguientes acciones: 
+1. Se debe abrir la Terminal. 
+2. Se debe oprimir cualquier tecla.
+3. Se le pedirá al usuario que introduzca el texto a 
+desplegar en forma rotatoria, finalizándolo oprimiendo la 
+tecla <enter>. 
+4. Si la tecla oprimida en el paso 2 es un número entre 1 y 5,
+   Se presentará N veces en el LCD el texto introducido en el paso 3,
+   siendo N el número asociado con la tecla oprimida en el paso 2.
+   Se regresa al paso 2.
+   Si la tecla oprimida no es un número entre 1 y 5,no se despliega nada y se regresa al paso 2.
+
+Un programa inspirador está en el archivo mensrot_capterminal.asm
